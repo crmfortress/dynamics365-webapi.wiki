@@ -1,0 +1,11 @@
+Welcome to the dynamics365-webapi wiki!
+
+
+----
+
+
+Get an Azure AD security token
+In this method, it gets the security token by passing client id and the key created in Azure. No need to pass any user account/password.
+
+https://msdn.microsoft.com/en-us/library/partnercenter/dn974935.aspx
+
